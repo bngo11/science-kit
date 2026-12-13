@@ -7,7 +7,7 @@ inherit cmake java-pkg-opt-2 python-single-r1
 
 DESCRIPTION="Translator library for raster geospatial data formats (includes OGR support)"
 HOMEPAGE="https://gdal.org/"
-SRC_URI="https://github.com/OSGeo/gdal/tarball/c8b4c45fca87d3e6fbf80e7a7898b8a661ad0edc -> gdal-3.13.3-c8b4c45.tar.gz"
+SRC_URI="https://github.com/OSGeo/gdal/tarball/8dc7720ed59676579af5726ebf2be28a2626c2ea -> gdal-3.13.4-8dc7720.tar.gz"
 
 LICENSE="BSD Info-ZIP MIT"
 SLOT="0/31" # subslot is libgdal.so.<SONAME>
