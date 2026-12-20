@@ -6,7 +6,7 @@ inherit cmake
 
 DESCRIPTION="PROJ - Cartographic Projections and Coordinate Transformations Library PROJ"
 HOMEPAGE="https://proj.org/"
-SRC_URI="https://github.com/OSGeo/PROJ/tarball/ce93bea6b5a18152b36e18c4179aae6df79a58b8 -> PROJ-9.9.0-ce93bea.tar.gz"
+SRC_URI="https://github.com/OSGeo/PROJ/tarball/d1010a905d16ba495afd2c0f2c5af871cf1210e2 -> PROJ-9.9.1-d1010a9.tar.gz"
 
 LICENSE="MIT"
 # Changes on every major release

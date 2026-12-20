@@ -6,7 +6,7 @@ inherit cmake
 
 DESCRIPTION="Repository for proj datum grids (for use by PROJ 7 or later)"
 HOMEPAGE="https://proj.org/"
-SRC_URI="https://github.com/OSGeo/PROJ-data/tarball/cdab44864a36a9f3c3e90a36637c5d8a86e624c6 -> PROJ-data-1.25.0-cdab448.tar.gz"
+SRC_URI="https://github.com/OSGeo/PROJ-data/tarball/99463f151473a54ac25f2c97c7674ca004fc1c6c -> PROJ-data-1.26.0-99463f1.tar.gz"
 
 LICENSE="MIT"
 # Changes on every major release
