@@ -6,7 +6,7 @@ inherit fortran-2 autotools
 
 DESCRIPTION="Guile-based library for scientific simulations"
 HOMEPAGE="http://ab-initio.mit.edu/libctl/"
-SRC_URI="https://github.com/NanoComp/libctl/tarball/5a460edaefd688fe0a90f00970545bfe239f96ac -> libctl-4.7.1-5a460ed.tar.gz"
+SRC_URI="https://github.com/NanoComp/libctl/tarball/69e88c25be3e629d7121f7b5639cc1b66ea71ec7 -> libctl-4.7.2-69e88c2.tar.gz"
 
 SLOT="0"
 LICENSE="GPL-2"
@@ -18,7 +18,7 @@ DEPEND="
 	sci-libs/nlopt"
 RDEPEND="${DEPEND}"
 
-S="${WORKDIR}/NanoComp-libctl-5a460ed"
+S="${WORKDIR}/NanoComp-libctl-69e88c2"
 
 src_install() {
 
