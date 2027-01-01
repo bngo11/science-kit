@@ -1,0 +1,14 @@
+BDEPEND=>=app-portage/elt-patches-20170815 || ( >=sys-devel/automake-1.17:1.17 ) >=sys-devel/autoconf-2.71 >=sys-devel/libtool-2.4
+DEFINED_PHASES=configure install
+DEPEND=gsl? ( sci-libs/gsl ) prng? ( sci-mathematics/prng ) rngstreams? ( sci-mathematics/rngstreams )
+DESCRIPTION=Universal Non-Uniform Random number generator
+EAPI=7
+HOMEPAGE=http://statmath.wu.ac.at/unuran/
+IUSE=doc examples gsl prng +rngstreams static-libs
+KEYWORDS=*
+LICENSE=GPL-2
+RDEPEND=gsl? ( sci-libs/gsl ) prng? ( sci-mathematics/prng ) rngstreams? ( sci-mathematics/rngstreams )
+SLOT=0
+SRC_URI=https://statmath.wu.ac.at/src/unuran-1.12.0.tar.gz -> unuran-1.12.0.tar.gz
+_eclasses_=autotools	619846d0d85ed5d3334692c0215a603e	libtool	f143db5a74ccd9ca28c1234deffede96	multilib	d410501a125f99ffb560b0c523cd3d1e	toolchain-funcs	e0d829078731b201984b8e02bfddd4e8
+_md5_=46bac1f0cd58b65a54b1995da375b9b1

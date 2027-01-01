@@ -1,0 +1,15 @@
+BDEPEND=>=app-portage/elt-patches-20170815 || ( >=sys-devel/automake-1.17:1.17 ) >=sys-devel/autoconf-2.71 >=sys-devel/libtool-2.4
+DEFINED_PHASES=configure install prepare setup
+DEPEND=net-libs/libtirpc sys-libs/zlib virtual/jpeg:0 szip? ( virtual/szip ) test? ( virtual/szip ) fortran? ( virtual/fortran )
+DESCRIPTION=General purpose library and format for storing scientific data
+EAPI=7
+HOMEPAGE=http://www.hdfgroup.org/hdf4.html
+IUSE=examples fortran szip static-libs test
+KEYWORDS=*
+LICENSE=NCSA-HDF
+RDEPEND=net-libs/libtirpc sys-libs/zlib virtual/jpeg:0 szip? ( virtual/szip ) fortran? ( virtual/fortran )
+REQUIRED_USE=test? ( szip )
+SLOT=0
+SRC_URI=https://github.com/HDFGroup/hdf4/tarball/54ebbf92d80a16923d017599d26a621fcb6c161a -> hdf4-4.4.0-54ebbf9.tar.gz
+_eclasses_=autotools	619846d0d85ed5d3334692c0215a603e	eutils	6e6c2737b59a4b982de6fb3ecefd87f8	flag-o-matic	d0939f99dd528dd0c5ec25284877bf5c	fortran-2	f75a2d9321053acf424991e805f32ede	libtool	f143db5a74ccd9ca28c1234deffede96	multilib	d410501a125f99ffb560b0c523cd3d1e	toolchain-funcs	e0d829078731b201984b8e02bfddd4e8
+_md5_=34d990faf76cbf354ef3e0baf872c8fb
