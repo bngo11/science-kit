@@ -1,4 +1,6 @@
+dev-libs
 media-libs
+sci-astronomy
 sci-biology
 sci-calculators
 sci-chemistry
@@ -7,5 +9,6 @@ sci-geosciences
 sci-libs
 sci-mathematics
 sci-misc
+sci-physics
 sci-visualization
 virtual
